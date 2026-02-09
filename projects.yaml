@@ -1,0 +1,24 @@
+projects:
+  - id: "breakout-engine"
+    title: "Project1 - Breakout"
+    description: "Breakout game and engine prototype with custom resource handling and early tooling ideas."
+    creationDate: "2026-02-09"
+    tags: ["game-engine", "sdl", "breakout", "c++"]
+    pageLink: "./Assignment1.html"
+    thumbnailLink: "./assets/images/breakout_photo1.png"
+
+  - id: "platformer-engine"
+    title: "Assignment 2 - Platformer"
+    description: "SDL platformer with a component-based engine and a custom tilemap editor."
+    creationDate: "2026-02-09"
+    tags: ["game-engine", "sdl", "platformer", "c++"]
+    pageLink: "./Assignment2.html"
+    thumbnailLink: "./assets/images/platformer/play.png"
+
+  - id: "particle-game-maker"
+    title: "Particle Game Maker"
+    description: "Particle simulation engine with PongChamp scripting and quad-tree optimization."
+    creationDate: "2026-02-09"
+    tags: ["game-engine", "particles", "scripting", "c++"]
+    pageLink: "./FinalProject.html"
+    thumbnailLink: "./assets/images/particle_engine.png"
