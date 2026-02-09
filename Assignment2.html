@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assignment 2 - Platformer</title>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        font-family: "Georgia", "Times New Roman", serif;
+        line-height: 1.6;
+        margin: 0;
+        background: #f7f5f2;
+        color: #1e1e1e;
+      }
+      main {
+        max-width: 900px;
+        margin: 48px auto;
+        padding: 0 24px 64px;
+        background: #ffffff;
+        border: 1px solid #e0ddd8;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+      h1, h2, h3 { font-family: "Palatino", "Georgia", serif; }
+      h1 { margin-top: 0; padding-top: 32px; font-size: 2.2rem; }
+      h2 { margin-top: 32px; font-size: 1.5rem; }
+      a { color: #1e6b44; }
+      .media img, .media video { display: block; max-width: 100%; margin: 16px 0; }
+      code { background: #f1f1f1; padding: 2px 6px; border-radius: 4px; }
+      ul { padding-left: 20px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Assignment 2 - Platformer</h1>
+      <p>Our first platformer using SDL: Spooky Epic Platformer Hour.</p>
+
+      <p>
+        Click <a href="./game-engines-docs/Assignment2_Docs/index.html">here</a>
+        to access the documentation. I suggest opening in a new tab.
+      </p>
+
+      <h2>Compiling</h2>
+      <p>The documentation linked above covers specifics on the project, but to compile simply run <code>make all</code>.</p>
+      <ul>
+        <li>Download the <a href="./download/platformer">binary</a>.</li>
+      </ul>
+
+      <h2>Post Mortem</h2>
+      <p>
+        Given more time to refine our game and engine, there are a number of design changes we would have
+        implemented. First of all, we would have added functionality to allow game objects to easily find
+        each other during gameplay. This change would have improved our game's efficiency as well as simplified
+        some of the more abstracted aspects of our engine. Given more time, our implemented component abstraction
+        could have been used to greater lengths than we accomplished. For example: we would have used inheritance
+        such that we could create custom GameObjects, and more unique game mechanics and levels. Our current model
+        does allow for creating complex connected systems, but we did not have the time to implement it in our game.
+      </p>
+      <p>
+        Once the prior were achieved, we would go into optimizing our tilemap editor. Currently, it is functional,
+        but in no means is it convenient. Working through the tilemap editor requires much unwanted clicking to get
+        across from tile to tile and to cycle back if you accidentally skipped past a tile you wanted to use. It is
+        not very flexible, and feels very clunky to use. With further polishing, this editor would be a very
+        comfortable and convenient tool to use for building game levels.
+      </p>
+
+      <h2>Other Deliverables</h2>
+      <h3>Demo Video</h3>
+      <div class="media">
+        <video width="960" height="540" controls>
+          <source src="./assets/vid/platformer_demo.mov" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <h3>Game Screenshots</h3>
+      <div class="media">
+        <img src="./assets/images/platformer/play.png" alt="Platformer screenshot play" />
+        <img src="./assets/images/platformer/freeze.png" alt="Platformer screenshot freeze" />
+        <img src="./assets/images/platformer/loss.png" alt="Platformer screenshot loss" />
+        <img src="./assets/images/platformer/victory.png" alt="Platformer screenshot victory" />
+      </div>
+    </main>
+  </body>
+</html>

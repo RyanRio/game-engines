@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project1 - Breakout</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        font-family: "Georgia", "Times New Roman", serif;
+        line-height: 1.6;
+        margin: 0;
+        background: #f7f5f2;
+        color: #1e1e1e;
+      }
+      main {
+        max-width: 900px;
+        margin: 48px auto;
+        padding: 0 24px 64px;
+        background: #ffffff;
+        border: 1px solid #e0ddd8;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+      h1, h2, h3 {
+        font-family: "Palatino", "Georgia", serif;
+      }
+      h1 {
+        margin-top: 0;
+        padding-top: 32px;
+        font-size: 2.2rem;
+      }
+      h2 {
+        margin-top: 32px;
+        font-size: 1.5rem;
+      }
+      a {
+        color: #1e6b44;
+      }
+      .meta {
+        color: #5b5b5b;
+      }
+      .media img, .media video {
+        display: block;
+        max-width: 100%;
+        margin: 16px 0;
+      }
+      code {
+        background: #f1f1f1;
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Project1 - Breakout</h1>
+      <p class="meta">My first game engines project.</p>
+
+      <p>
+        Quick note before we get into things: Click
+        <a href="./game-engines-docs/Assignment1_Docs/index.html">here</a>
+        to access the docs (I suggest opening a new tab).
+      </p>
+
+      <h2>Compiling</h2>
+      <p>
+        The docs go into specific details about the project, but I'll quickly note that to compile
+        simply run <code>python3 build.py</code>.
+      </p>
+      <ul>
+        <li>Download the <a href="./download/breakout">binary</a>.</li>
+      </ul>
+
+      <h2>Post Mortem</h2>
+      <p>
+        If I had more time there is really only one direction I would want to take the project.
+        As we discussed in class, the line between a game engine and a game blurs, and in my
+        opinion the blur happens depending on where the game is coupled to the engine. In my
+        engine, resources are handled independently to the concept of a "breakout" game however
+        things like GameObject are about 80/20 in terms of how independent they are. I was going
+        in the direction of making GameObject's an abstraction the engine provides, however I ended
+        up only utilizing that abstraction halfheartedly, creating classes to represent the ball and
+        brick yet still coding some functionality for them into the engine classes.
+      </p>
+      <p>
+        If I could achieve this separation, then I would want to look into tooling. For instance,
+        I am pretty happy with how the LevelManager turned out, but it would be nice to be able to
+        add bricks to a screen and then save that layout. This idea is essentially just "placing
+        textures on a screen" which the engine should be able to handle. I am excited to get into
+        tooling like this and look forward to implementing some in my upcoming platformer.
+      </p>
+      <p>
+        The Localization engine was a very interesting challenge. There were hundreds of posts
+        online about how to get unicode working, but almost none of them worked for me. I ended
+        up throwing together a bunch of different ideas and sifting through documentation, and the
+        program functions as expected but now for instance printing to the terminal does not work.
+        I am happy it works with the sdl_ttf library though. Tangentially, it would be nice to be
+        able to instantiate all types of resources on the fly, in order to build a level.
+      </p>
+
+      <h2>Other Deliverables</h2>
+      <h3>Demo Video</h3>
+      <div class="media">
+        <video width="960" height="540" controls>
+          <source src="./assets/vid/breakout_demo.mov" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <h3>Game Screenshots</h3>
+      <div class="media">
+        <img src="./assets/images/breakout_photo1.png" alt="Breakout screenshot 1" />
+        <img src="./assets/images/breakout_photo2.png" alt="Breakout screenshot 2" />
+        <img src="./assets/images/breakout_photo3.png" alt="Breakout screenshot 3" />
+      </div>
+    </main>
+  </body>
+</html>

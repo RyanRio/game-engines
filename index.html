@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Game Engines</title>
+  <meta name="description" content="Assignments and writeups from the Game Engines course.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/cards.css">
+  <!-- <link rel="stylesheet" href="styles/modal.css"> Modal styles not currently used -->
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container">
+      <h1>Game Engines</h1>
+      <p class="site-description">Assignments and writeups from the Game Engines course.</p>
+      <div class="stats">
+        <span>3 projects</span>
+        <span>0 featured</span>
+        <span>Since 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <div class="filter-section">
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search projects...">
+        <button id="clear-search">Clear</button>
+      </div>
+      <div class="tag-filters">
+        <button class="tag-filter active" data-tag="all">All</button>
+        <button class="tag-filter" data-tag="breakout">breakout</button><button class="tag-filter" data-tag="c++">c++</button><button class="tag-filter" data-tag="game-engine">game-engine</button><button class="tag-filter" data-tag="particles">particles</button><button class="tag-filter" data-tag="platformer">platformer</button><button class="tag-filter" data-tag="scripting">scripting</button><button class="tag-filter" data-tag="sdl">sdl</button>
+      </div>
+      <div class="sort-controls">
+        <label>Sort by:</label>
+        <select id="sort-select">
+          <option value="date">Date (Newest)</option>
+          <option value="date-asc">Date (Oldest)</option>
+          <option value="name">Name (A-Z)</option>
+          <option value="name-desc">Name (Z-A)</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="projects-grid" id="projects-grid">
+      
+    <div class="project-card" data-project-id="breakout-engine" style="background-image: url('./assets/images/breakout_photo1.png');">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="./Assignment1.html" target="_blank" rel="noopener noreferrer" class="title-link">
+              Project1 - Breakout
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">February 8, 2026</p>
+          <p class="project-description">Breakout game and engine prototype with custom resource handling and early tooling ideas.</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="game-engine">game-engine</span><span class="tag" data-tag="sdl">sdl</span><span class="tag" data-tag="breakout">breakout</span><span class="tag" data-tag="c++">c++</span></div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="project-card" data-project-id="platformer-engine" style="background-image: url('./assets/images/platformer/play.png');">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="./Assignment2.html" target="_blank" rel="noopener noreferrer" class="title-link">
+              Assignment 2 - Platformer
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">February 8, 2026</p>
+          <p class="project-description">SDL platformer with a component-based engine and a custom tilemap editor.</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="game-engine">game-engine</span><span class="tag" data-tag="sdl">sdl</span><span class="tag" data-tag="platformer">platformer</span><span class="tag" data-tag="c++">c++</span></div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="project-card" data-project-id="particle-game-maker" style="background-image: url('./assets/images/particle_engine.png');">
+      
+      <div class="card-content">
+        <div class="card-info">
+          <h3 class="project-title">
+            <a href="./FinalProject.html" target="_blank" rel="noopener noreferrer" class="title-link">
+              Particle Game Maker
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-date">February 8, 2026</p>
+          <p class="project-description">Particle simulation engine with PongChamp scripting and quad-tree optimization.</p>
+        </div>
+        <div class="card-bottom">
+          <div class="project-tags"><span class="tag" data-tag="game-engine">game-engine</span><span class="tag" data-tag="particles">particles</span><span class="tag" data-tag="scripting">scripting</span><span class="tag" data-tag="c++">c++</span></div>
+          
+        </div>
+      </div>
+    </div>
+    </div>
+    
+    <div class="no-results" id="no-results" style="display: none;">
+      <p>No projects found matching your criteria.</p>
+      <button id="clear-filters">Clear all filters</button>
+    </div>
+  </main>
+
+  <!-- Modal HTML commented out - currently not used -->
+  <!-- 
+    <div id="project-modal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title"></h2>
+          <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-image">
+            <img id="modal-thumbnail" src="" alt="">
+          </div>
+          <div class="modal-info">
+            <p id="modal-description"></p>
+            <p class="modal-date">Created: <span id="modal-date"></span></p>
+            <div class="modal-tags" id="modal-tags"></div>
+            <div class="modal-actions">
+              <a id="modal-primary-link" href="" class="btn-primary" target="_blank" rel="noopener">View Project</a>
+              <a id="modal-source-link" href="" class="btn-secondary" target="_blank" rel="noopener" style="display: none;">Source Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="modal-navigation">
+          <button id="modal-prev" class="nav-btn">← Previous</button>
+          <button id="modal-next" class="nav-btn">Next →</button>
+        </div>
+      </div>
+    </div> -->
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Generated with ❤️ by <a href="https://github.com/quasarbright/projection" target="_blank" rel="noopener noreferrer">Projection <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; margin-left: 4px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"></path><polyline points="15,3 21,3 21,9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></p>
+    </div>
+  </footer>
+
+  <script>
+    window.PROJECTS_DATA = {
+  "projects": [
+    {
+      "id": "breakout-engine",
+      "title": "Project1 - Breakout",
+      "description": "Breakout game and engine prototype with custom resource handling and early tooling ideas.",
+      "creationDate": "2026-02-09",
+      "tags": [
+        "game-engine",
+        "sdl",
+        "breakout",
+        "c++"
+      ],
+      "pageLink": "./Assignment1.html",
+      "thumbnailLink": "./assets/images/breakout_photo1.png"
+    },
+    {
+      "id": "platformer-engine",
+      "title": "Assignment 2 - Platformer",
+      "description": "SDL platformer with a component-based engine and a custom tilemap editor.",
+      "creationDate": "2026-02-09",
+      "tags": [
+        "game-engine",
+        "sdl",
+        "platformer",
+        "c++"
+      ],
+      "pageLink": "./Assignment2.html",
+      "thumbnailLink": "./assets/images/platformer/play.png"
+    },
+    {
+      "id": "particle-game-maker",
+      "title": "Particle Game Maker",
+      "description": "Particle simulation engine with PongChamp scripting and quad-tree optimization.",
+      "creationDate": "2026-02-09",
+      "tags": [
+        "game-engine",
+        "particles",
+        "scripting",
+        "c++"
+      ],
+      "pageLink": "./FinalProject.html",
+      "thumbnailLink": "./assets/images/particle_engine.png"
+    }
+  ],
+  "config": {
+    "title": "Game Engines",
+    "description": "Assignments and writeups from the Game Engines course.",
+    "baseUrl": "./",
+    "dynamicBackgrounds": []
+  }
+};
+  </script>
+  <script src="scripts/search.js"></script>
+  <script src="scripts/filter.js"></script>
+  <script src="scripts/modal.js"></script>
+  <script src="scripts/dynamic-background.js"></script>
+</body>
+</html>

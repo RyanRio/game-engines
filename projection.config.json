@@ -1,0 +1,7 @@
+{
+  "title": "Game Engines",
+  "description": "Assignments and writeups from the Game Engines course.",
+  "baseUrl": "/game-engines/",
+  "output": "dist",
+  "deployBranch": "gh-pages"
+}
